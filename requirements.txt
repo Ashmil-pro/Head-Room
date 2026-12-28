@@ -1,0 +1,10 @@
+PySide6
+psutil
+pythonnet
+pywin32
+GPUtil
+pyqtgraph
+anthropic
+reportlab
+jinja2
+markdown
